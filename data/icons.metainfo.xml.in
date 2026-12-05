@@ -27,6 +27,11 @@
   <project_group>Oculus Desktop</project_group>
 
   <releases>
+    <release version="27.0" date="2026-12-05" urgency="medium">
+      <description>
+        <p>Part of Oculus Desktop 27.0.</p>
+      </description>
+    </release>
     <release version="9.0.0" date="2026-08-23" urgency="medium">
       <description translate="no">
         <p>Additions:</p>
