@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-22 01:29+0000\n"
+"POT-Creation-Date: 2026-12-05 20:54+0000\n"
 "PO-Revision-Date: 2026-09-23 02:04+0000\n"
 "Last-Translator: Automatic translation add-on <noreply-addon-"
 "autotranslate@weblate.org>\n"
@@ -21,22 +21,28 @@ msgstr ""
 "X-Generator: Weblate 2026.5\n"
 
 #: data/icons.metainfo.xml.in:10
-msgid "elementary Icons"
-msgstr "Εικονίδια elementary"
+msgid "Oculus Icons"
+msgstr ""
 
 #: data/icons.metainfo.xml.in:11
-msgid "Named, vector icons for elementary OS"
+msgid "Named, vector icons for Oculus Desktop"
 msgstr ""
 
 #: data/icons.metainfo.xml.in:14
 msgid ""
-"An original set of vector icons designed specifically for elementary OS and "
-"its desktop environment: Pantheon."
+"An original set of vector icons designed specifically for the Pantheon "
+"desktop environment of Oculus Desktop."
 msgstr ""
 
-#: data/icons.metainfo.xml.in:26
-msgid "elementary, Inc."
-msgstr "elementary, Inc."
+#: data/icons.metainfo.xml.in:15
+msgid "Based on upstream work by elementary, Inc."
+msgstr ""
+
+#~ msgid "elementary Icons"
+#~ msgstr "Εικονίδια elementary"
+
+#~ msgid "elementary, Inc."
+#~ msgstr "elementary, Inc."
 
 #~ msgid "Additions:"
 #~ msgstr "Προσθήκες:"

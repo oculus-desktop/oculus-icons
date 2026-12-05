@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-22 01:29+0000\n"
+"POT-Creation-Date: 2026-12-05 20:54+0000\n"
 "PO-Revision-Date: 2026-10-20 22:04+0000\n"
 "Last-Translator: Italo Felipe Capasso Ballesteros <italo@gp-mail.com>\n"
 "Language-Team: Spanish <https://l10n.elementaryos.org/projects/desktop/icons-"
@@ -20,24 +20,32 @@ msgstr ""
 "X-Generator: Weblate 2026.5\n"
 
 #: data/icons.metainfo.xml.in:10
-msgid "elementary Icons"
-msgstr "Iconos de elementary"
+msgid "Oculus Icons"
+msgstr ""
 
 #: data/icons.metainfo.xml.in:11
-msgid "Named, vector icons for elementary OS"
+#, fuzzy
+msgid "Named, vector icons for Oculus Desktop"
 msgstr "Iconos vectoriales con nombre para elementary OS"
 
 #: data/icons.metainfo.xml.in:14
+#, fuzzy
 msgid ""
-"An original set of vector icons designed specifically for elementary OS and "
-"its desktop environment: Pantheon."
+"An original set of vector icons designed specifically for the Pantheon "
+"desktop environment of Oculus Desktop."
 msgstr ""
 "Un conjunto original de iconos vectoriales diseñados específicamente para el "
 "sistema operativo elementary y su entorno de escritorio: Pantheon."
 
-#: data/icons.metainfo.xml.in:26
-msgid "elementary, Inc."
-msgstr "elementary, Inc."
+#: data/icons.metainfo.xml.in:15
+msgid "Based on upstream work by elementary, Inc."
+msgstr ""
+
+#~ msgid "elementary Icons"
+#~ msgstr "Iconos de elementary"
+
+#~ msgid "elementary, Inc."
+#~ msgstr "elementary, Inc."
 
 #~ msgid "Additions:"
 #~ msgstr "Iconos agregados:"

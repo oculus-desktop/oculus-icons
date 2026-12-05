@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-22 01:29+0000\n"
+"POT-Creation-Date: 2026-12-05 20:54+0000\n"
 "PO-Revision-Date: 2021-11-22 14:23-0800\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -17,19 +17,19 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 #: data/icons.metainfo.xml.in:10
-msgid "elementary Icons"
+msgid "Oculus Icons"
 msgstr ""
 
 #: data/icons.metainfo.xml.in:11
-msgid "Named, vector icons for elementary OS"
+msgid "Named, vector icons for Oculus Desktop"
 msgstr ""
 
 #: data/icons.metainfo.xml.in:14
 msgid ""
-"An original set of vector icons designed specifically for elementary OS and "
-"its desktop environment: Pantheon."
+"An original set of vector icons designed specifically for the Pantheon "
+"desktop environment of Oculus Desktop."
 msgstr ""
 
-#: data/icons.metainfo.xml.in:26
-msgid "elementary, Inc."
+#: data/icons.metainfo.xml.in:15
+msgid "Based on upstream work by elementary, Inc."
 msgstr ""
