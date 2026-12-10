@@ -2,6 +2,14 @@ import sys
 import xml.etree.ElementTree as ET
 
 ET.register_namespace("","http://www.w3.org/2000/svg")
+# Keep the conventional prefixes: some SVG renderers (GTK 4's) do not resolve
+# auto-generated ns0/ns3 prefixes for xlink:href, leaving gradients unresolved
+ET.register_namespace("xlink","http://www.w3.org/1999/xlink")
+ET.register_namespace("inkscape","http://www.inkscape.org/namespaces/inkscape")
+ET.register_namespace("sodipodi","http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd")
+ET.register_namespace("dc","http://purl.org/dc/elements/1.1/")
+ET.register_namespace("cc","http://creativecommons.org/ns#")
+ET.register_namespace("rdf","http://www.w3.org/1999/02/22-rdf-syntax-ns#")
 
 svg = "{http://www.w3.org/2000/svg}"
 fTop = sys.argv[1]     # Type file
