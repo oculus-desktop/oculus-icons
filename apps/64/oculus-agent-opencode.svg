@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A5260"/><stop offset="1" stop-color="#262A33"/></linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".08" stop-color="#fff" stop-opacity=".16"/><stop offset=".92" stop-color="#fff" stop-opacity=".1"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="150%"><feGaussianBlur stdDeviation="1.6"/></filter>
+    <filter id="etch" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation=".4"/></filter>
+  </defs>
+  <rect x="5" y="7" width="54" height="53" rx="6.5" fill="#000" opacity=".32" filter="url(#soft)"/>
+  <rect x="4" y="4" width="56" height="55" rx="6.5" fill="url(#body)"/>
+  <rect x="4.5" y="4.5" width="55" height="54" rx="6" fill="none" stroke="url(#rim)"/>
+  <g fill="#000" opacity=".28" filter="url(#etch)" transform="translate(0 1.2)"><g transform="translate(15.000 14.000) scale(1.41667)"><path d="M22 24H2V0h20zM17 4.8H7v14.4h10z"/></g></g>
+  <g fill="#fff"><g transform="translate(15.000 14.000) scale(1.41667)"><path d="M22 24H2V0h20zM17 4.8H7v14.4h10z"/></g></g>
+</svg>
